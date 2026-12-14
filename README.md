@@ -6,7 +6,7 @@ Platform engineer in the Baltimore / DC area. I build automation that business t
 - Before that, operations and Power Platform work at Danfoss, and finance and accounting before I moved into tech
 - M.S. in Artificial Intelligence and Machine Learning, Colorado State University
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Melissa%20Charles-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/melissawcharles/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Melissa%20Charles-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/melissa-charles-1a7421456/)
 [![Medium](https://img.shields.io/badge/Medium-Melissa%20Charles-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@melissacharles.py/)
 [![Email](https://img.shields.io/badge/Email-melissacharles.py%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:melissacharles.py@gmail.com)
 
