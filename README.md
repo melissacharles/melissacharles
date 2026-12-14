@@ -2,7 +2,7 @@
 
 Platform engineer in the Baltimore / DC area. I build automation that business teams can rely on: workflow platforms, approval processes and the cloud infrastructure underneath them. I like scoping a problem down to the simplest thing that will hold up, then building it, securing it and documenting it so someone else can own it.
 
-- Platform Engineer at WEX, running a self-hosted Apache Airflow 3 platform on Azure Kubernetes Service for 5 data teams
+- Platform Engineer at WEX, running a self-hosted Apache Airflow 3 platform on Azure Kubernetes Service for several data teams
 - Before that, operations and Power Platform work at Danfoss, and finance and accounting before I moved into tech
 - M.S. in Artificial Intelligence and Machine Learning, Colorado State University
 
